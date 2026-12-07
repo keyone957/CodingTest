@@ -11,63 +11,73 @@
 #include <stack>
 #include <string>
 #include <vector>
+#include <unordered_set>
+#include<unordered_map>
+#include<math.h>
+#include<cstring>
 using namespace std;
+bool visit[27];
+int maxCnt;
 int L, C;
-char arr[15];
-int isused[15];
-int ja, mo;
-vector<char> input;
-void func(int k)
+vector<char> inputArr;
+vector<char> curArr;
+int moCnt = 0;
+bool checkMo(char check)
 {
-	if (k == L)
-	{
-		for (int i = 0; i < L; i++)
-		{
-			if (arr[i] == 'a' || arr[i] == 'e' || arr[i] == 'i' || arr[i] == 'o' || arr[i] == 'u')
-			{
-				ja++;
-			}
-			else
-			{
-				mo++;
-			}
-		}
-		if (ja >= 1 && mo >= 2)
-		{
-			for (int i = 0; i < L; i++)
-			{
-				cout << arr[i];
-			}
-			cout << "\n";
-		}
-		ja = 0;
-		mo = 0;
-		return;
-	}
-	for (int i = 0; i < C; i++)
-	{
-		if (!isused[i]&& arr[k - 1] <= input[i])
-		{
-			arr[k] = input[i];
-			isused[i] = 1;
-			func(k + 1);
-			isused[i] = 0;
-		}
-	}
+    bool isMo = false;
+    if (check == 'a' || check == 'e' || check == 'i' || check == 'o' || check == 'u')
+    {
+        isMo = true;
+    }
+    return isMo;
+}
+void dfs(int cur)
+{
+    if (cur == L)
+    {
+        if (moCnt >= 1 && L - moCnt >= 2)
+        {
+            int check = 0;
+            for (int i = 0; i < L; i++)
+            {
+                cout << curArr[i];
+            }
+            cout << '\n';
+        }
+        return;
+        cout << '\n';
+        return;
+    }
+    for (int i = 0; i < C; i++)
+    {
+        if (!visit[inputArr[i]-'a']&&(cur==0||curArr[cur-1]<inputArr[i]))
+        {
+            curArr.push_back(inputArr[i]);
+            visit[inputArr[i] - 'a'] = true;
+            if (checkMo(inputArr[i] )) moCnt++;
+            dfs(cur + 1);
+            if (checkMo(inputArr[i] )) moCnt--;
+            curArr.pop_back();
+            visit[inputArr[i] - 'a'] = false;
+        }
+    }
 
 }
 int main()
 {
-	ios::sync_with_stdio(false);
-	cin.tie(NULL);
-	cout.tie(NULL);
-	cin >> L >> C;
-	for (int i = 0; i < C; i++)
-	{
-		char en;
-		cin >> en;
-		input.push_back(en);
-	}
-	sort(input.begin(), input.end());
-	func(0);
+    ios::sync_with_stdio(false);
+    cin.tie(NULL);
+    cout.tie(NULL);
+    cin >> L >> C;
+    maxCnt = L;
+    for (int i = 0; i < C; i++)
+    {
+        char al;
+        cin >> al;
+        inputArr.push_back(al);
+    }
+
+    sort(inputArr.begin(), inputArr.end());
+    dfs(0);
+
 }
