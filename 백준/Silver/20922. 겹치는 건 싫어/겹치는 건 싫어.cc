@@ -1,52 +1,48 @@
-#include <algorithm>
-#include <deque>
-#include <functional>
+
 #include <iostream>
-#include <iterator>
-#include <list>
-#include <map>
-#include <queue>
-#include <set>
-#include <sstream>
-#include <stack>
-#include <string>
 #include <vector>
-#include <unordered_set>
-#include<unordered_map>
-#include<math.h>
-#include<cstring>
+#include <unordered_map>
+#include <algorithm>
 using namespace std;
-int n, k;
-int arr[200001];
-int countArr[100001];
+
 int main()
 {
     ios::sync_with_stdio(false);
-    cin.tie(NULL);
-    cout.tie(NULL);
-    cin >> n >> k;
-    for (int i = 0; i < n; i++)
+    cin.tie(nullptr);
+
+    int N, K;
+    cin >> N >> K;
+
+    vector<int> nums(N);
+    for(int i=0;i<N;i++)
     {
-        cin >> arr[i];
+        cin >> nums[i];
     }
-    int left = 0;
-    int right = 0;
-    int count = 0;
-    while (right < n)
+
+    int answer=0;
+    int left=0;
+    int right=0;
+    unordered_map<int,int> cnt;
+
+    while(right<N)
     {
-      
-        if (countArr[arr[right]] < k)
+        cnt[nums[right]]++;
+
+        while(cnt[nums[right]]>K)
         {
-            countArr[arr[right]]++;
-            count = max(count, right - left + 1);
-            right++;
-        }
-        else
-        {
-            countArr[arr[left]]--;
+            cnt[nums[left]]--;
+            if(cnt[nums[left]]==0)
+            {
+                cnt.erase(nums[left]);
+            }
             left++;
         }
 
+        answer=max(answer,right-left+1);
+        right++;
     }
-    cout << count;
+
+    cout << answer << '\n';
+
+    return 0;
 }
