@@ -9,6 +9,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/keyone957/CodingTest/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/keyone957/CodingTest/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/keyone957/CodingTest/tree/master/0014-longest-common-prefix) |
+| [0027-remove-element](https://github.com/keyone957/CodingTest/tree/master/0027-remove-element) |
 | [0049-group-anagrams](https://github.com/keyone957/CodingTest/tree/master/0049-group-anagrams) |
 | [0063-unique-paths-ii](https://github.com/keyone957/CodingTest/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/keyone957/CodingTest/tree/master/0064-minimum-path-sum) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/keyone957/CodingTest/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/keyone957/CodingTest/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/keyone957/CodingTest/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/keyone957/CodingTest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/keyone957/CodingTest/tree/master/0189-rotate-array) |
