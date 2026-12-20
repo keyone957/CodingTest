@@ -19,6 +19,7 @@
 | [0130-surrounded-regions](https://github.com/keyone957/CodingTest/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/keyone957/CodingTest/tree/master/0134-gas-station) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/keyone957/CodingTest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/keyone957/CodingTest/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/keyone957/CodingTest/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/keyone957/CodingTest/tree/master/0239-sliding-window-maximum) |
@@ -43,6 +44,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/keyone957/CodingTest/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/keyone957/CodingTest/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/keyone957/CodingTest/tree/master/0208-implement-trie-prefix-tree) |
 | [0219-contains-duplicate-ii](https://github.com/keyone957/CodingTest/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/keyone957/CodingTest/tree/master/0242-valid-anagram) |
@@ -176,6 +178,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keyone957/CodingTest/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 ## Design
 |  |
 | ------- |
@@ -191,6 +194,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/keyone957/CodingTest/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/keyone957/CodingTest/tree/master/0242-valid-anagram) |
 | [0881-boats-to-save-people](https://github.com/keyone957/CodingTest/tree/master/0881-boats-to-save-people) |
 ## Bit Manipulation
@@ -200,6 +204,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/keyone957/CodingTest/tree/master/1267-count-servers-that-communicate) |
 ## Heap (Priority Queue)
 |  |
@@ -234,4 +239,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/keyone957/CodingTest/tree/master/1929-concatenation-of-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
