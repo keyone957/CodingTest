@@ -31,6 +31,7 @@
 | [0752-open-the-lock](https://github.com/keyone957/CodingTest/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/keyone957/CodingTest/tree/master/0778-swim-in-rising-water) |
 | [0881-boats-to-save-people](https://github.com/keyone957/CodingTest/tree/master/0881-boats-to-save-people) |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/keyone957/CodingTest/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/keyone957/CodingTest/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/keyone957/CodingTest/tree/master/1046-last-stone-weight) |
@@ -179,6 +180,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/keyone957/CodingTest/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
 ## Design
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 | [0169-majority-element](https://github.com/keyone957/CodingTest/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/keyone957/CodingTest/tree/master/0242-valid-anagram) |
 | [0881-boats-to-save-people](https://github.com/keyone957/CodingTest/tree/master/0881-boats-to-save-people) |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -212,6 +215,7 @@
 | [0239-sliding-window-maximum](https://github.com/keyone957/CodingTest/tree/master/0239-sliding-window-maximum) |
 | [0778-swim-in-rising-water](https://github.com/keyone957/CodingTest/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/keyone957/CodingTest/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/keyone957/CodingTest/tree/master/1046-last-stone-weight) |
 ## Sliding Window
 |  |
@@ -251,4 +255,20 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/keyone957/CodingTest/tree/master/0206-reverse-linked-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/keyone957/CodingTest/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
