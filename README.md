@@ -163,6 +163,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/keyone957/CodingTest/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/keyone957/CodingTest/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/keyone957/CodingTest/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/keyone957/CodingTest/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/keyone957/CodingTest/tree/master/0125-valid-palindrome) |
@@ -285,4 +286,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/keyone957/CodingTest/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/keyone957/CodingTest/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/keyone957/CodingTest/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
